@@ -46,3 +46,21 @@ def mostrarVentas(dicDeVentas):
             "Pago:", venta["metodoPago"], "|",
             "Estado:", venta["estadoPedido"]
         )
+
+# Saca los precios
+def obtenerValor(valorDeConsumo):
+    return valorDeConsumo["valorConsumo"]
+
+# Los ordena
+def ordenarVentas(dicDeVentas):
+    ventasMenorAMayor = sorted(dicDeVentas, key=obtenerValor, reverse=True)
+    for dicDeVentas in ventasMenorAMayor:
+        print(
+            "ID:", dicDeVentas["idVenta"], "|",
+            "Cliente:", dicDeVentas["nombreCliente"], "|",
+            "Mesa:", dicDeVentas["numeroMesa"], "|",
+            "Plato:", dicDeVentas["platoPrincipal"], "|",
+            "Valor:", dicDeVentas["valorConsumo"], "|",
+            "Pago:", dicDeVentas["metodoPago"], "|",
+            "Estado:", dicDeVentas["estadoPedido"]
+        )
