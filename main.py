@@ -90,3 +90,27 @@ def eliminarVenta(dicDeVentas, ventaAEliminarPorID):
         else:
             return print("Venta no encontrada")
 
+def agregarVenta(ventas, idVenta, nombreCliente, numeroMesa, platoPrincipal, valorConsumo, metodoPago, estadoPedido):
+    while True:
+        idExiste = False
+        for venta in ventas:
+            if venta["idVenta"] == idVenta:
+                idExiste = True
+        
+        if idExiste:
+            print("El ID ya existe, ingresa otro ID")
+            idVenta = int(input("Nuevo ID: "))
+        else:
+            break
+
+    nuevaVenta = {
+        "idVenta": idVenta,
+        "nombreCliente": nombreCliente,
+        "numeroMesa": numeroMesa,
+        "platoPrincipal": platoPrincipal,
+        "valorConsumo": valorConsumo,
+        "metodoPago": metodoPago,
+        "estadoPedido": estadoPedido
+    }
+    ventas.append(nuevaVenta)
+    print("Venta agregada")
