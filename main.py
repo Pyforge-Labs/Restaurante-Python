@@ -29,7 +29,42 @@ ventasRestaurante = [
     {"idVenta": 10, "nombreCliente": "Mateo", "numeroMesa": 10, "platoPrincipal": "Lasaña", "valorConsumo": 31000, "metodoPago": metodosPago[2], "estadoPedido": estadosPedido[1]}
 ]
 
-while exit == True:
+menu = 0
+
+while menu != 6:
+    print("\n=== MENU RESTAURANTE ===")
+    print("1. Mostrar ventas")
+    print("2. Ordenar ventas")
+    print("3. Buscar venta")
+    print("4. Eliminar venta")
+    print("5. Agregar venta")
+    print("6. Salir")
+
+    menu = int(input("Elige una opcion: "))
+
+    if menu == 1:
+        mostrarVentas(ventasRestaurante)
+    elif menu == 2:
+        ordenarVentas(ventasRestaurante)
+    elif menu == 3:
+        idBuscar = int(input("ID a buscar: "))
+        buscarVenta(ventasRestaurante, idBuscar)
+    elif menu == 4:
+        idEliminar = int(input("ID a eliminar: "))
+        eliminarVenta(ventasRestaurante, idEliminar)
+    elif menu == 5:
+        idVenta = int(input("ID: "))
+        nombreCliente = input("Nombre: ")
+        numeroMesa = int(input("Mesa: "))
+        platoPrincipal = input("Plato: ")
+        valorConsumo = int(input("Valor: "))
+        metodoPago = input("Metodo de pago (EFECTIVO/TARJETA/TRANSFERENCIA): ")
+        estadoPedido = input("Estado (ENTREGADO/PENDIENTE): ")
+        agregarVenta(ventasRestaurante, idVenta, nombreCliente, numeroMesa, platoPrincipal, valorConsumo, metodoPago, estadoPedido)
+    elif menu == 6:
+        print("Saliendo...")
+    else:
+        print("Opcion no valida")
 
 
 def mostrarVentas(dicDeVentas):
