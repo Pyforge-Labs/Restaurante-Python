@@ -1,0 +1,33 @@
+import auth
+
+menu = 0 # Opciones del menu
+exit # Validacion del menu
+
+# El import es conceptual... Separar el menu de login y el menu del resturante, y no aceder al de resturante si el de login es false.
+
+try:
+    auth 
+    exit == False
+except:
+    exit = True
+
+# Datos de resturantes
+
+metodosPago = ["EFECTIVO", "TARJETA", "TRANSFERENCIA"]
+estadosPedido = ["ENTREGADO", "PENDIENTE"]
+
+ventasRestaurante = [
+    {"idVenta": 1, "nombreCliente": "Ana", "numeroMesa": 1, "platoPrincipal": "Pizza", "valorConsumo": 32000, "metodoPago": metodosPago[0], "estadoPedido": estadosPedido[0]},
+    {"idVenta": 2, "nombreCliente": "Luis", "numeroMesa": 4, "platoPrincipal": "Hamburguesa", "valorConsumo": 25000, "metodoPago": metodosPago[1], "estadoPedido": estadosPedido[0]},
+    {"idVenta": 3, "nombreCliente": "Camila", "numeroMesa": 2, "platoPrincipal": "Pasta", "valorConsumo": 28000, "metodoPago": metodosPago[2], "estadoPedido": estadosPedido[1]},
+    {"idVenta": 4, "nombreCliente": "Carlos", "numeroMesa": 6, "platoPrincipal": "Sushi", "valorConsumo": 45000, "metodoPago": metodosPago[1], "estadoPedido": estadosPedido[0]},
+    {"idVenta": 5, "nombreCliente": "Maria", "numeroMesa": 3, "platoPrincipal": "Ensalada", "valorConsumo": 20000, "metodoPago": metodosPago[0], "estadoPedido": estadosPedido[1]},
+    {"idVenta": 6, "nombreCliente": "Jorge", "numeroMesa": 5, "platoPrincipal": "Tacos", "valorConsumo": 26000, "metodoPago": metodosPago[2], "estadoPedido": estadosPedido[0]},
+    {"idVenta": 7, "nombreCliente": "Laura", "numeroMesa": 7, "platoPrincipal": "Pollo Asado", "valorConsumo": 34000, "metodoPago": metodosPago[0], "estadoPedido": estadosPedido[0]},
+    {"idVenta": 8, "nombreCliente": "Andres", "numeroMesa": 8, "platoPrincipal": "Ramen", "valorConsumo": 39000, "metodoPago": metodosPago[1], "estadoPedido": estadosPedido[1]},
+    {"idVenta": 9, "nombreCliente": "Sofia", "numeroMesa": 9, "platoPrincipal": "Bandeja Paisa", "valorConsumo": 36000, "metodoPago": metodosPago[0], "estadoPedido": estadosPedido[0]},
+    {"idVenta": 10, "nombreCliente": "Mateo", "numeroMesa": 10, "platoPrincipal": "Lasaña", "valorConsumo": 31000, "metodoPago": metodosPago[2], "estadoPedido": estadosPedido[1]}
+]
+
+while exit == True:
+
