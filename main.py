@@ -81,3 +81,12 @@ def buscarVenta(dicDeVentas, ventaABuscarPorID):
         else:
             return print("Venta no encotrada")
 
+def eliminarVenta(dicDeVentas, ventaAEliminarPorID):
+    for venta in dicDeVentas:
+        if venta["idVenta"] == ventaAEliminarPorID:
+            dicDeVentas.remove(venta)
+            print("Venta eliminada")
+            return
+        else:
+            return print("Venta no encontrada")
+
