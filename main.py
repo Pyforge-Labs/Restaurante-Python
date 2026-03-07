@@ -31,3 +31,18 @@ ventasRestaurante = [
 
 while exit == True:
 
+
+def mostrarVentas(dicDeVentas):
+
+    print("=== LISTA DE VENTAS ===")
+
+    for venta in dicDeVentas:
+        print(
+            "ID:", venta["idVenta"], "|",
+            "Cliente:", venta["nombreCliente"], "|",
+            "Mesa:", venta["numeroMesa"], "|",
+            "Plato:", venta["platoPrincipal"], "|",
+            "Valor:", venta["valorConsumo"], "|",
+            "Pago:", venta["metodoPago"], "|",
+            "Estado:", venta["estadoPedido"]
+        )
