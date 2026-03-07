@@ -64,3 +64,20 @@ def ordenarVentas(dicDeVentas):
             "Pago:", dicDeVentas["metodoPago"], "|",
             "Estado:", dicDeVentas["estadoPedido"]
         )
+
+def buscarVenta(dicDeVentas, ventaABuscarPorID):
+    for venta in dicDeVentas:
+        if venta["idVenta"] == ventaABuscarPorID:
+            print(
+                "ID:", venta["idVenta"], "|",
+                "Cliente:", venta["nombreCliente"], "|",
+                "Mesa:", venta["numeroMesa"], "|",
+                "Plato:", venta["platoPrincipal"], "|",
+                "Valor:", venta["valorConsumo"], "|",
+                "Pago:", venta["metodoPago"], "|",
+                "Estado:", venta["estadoPedido"]
+            )
+            return
+        else:
+            return print("Venta no encotrada")
+
